@@ -1,0 +1,13 @@
+{
+  "name": "@etherm/example-tui",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "node --experimental-ffi --import tsx ./index.tsx" },
+  "dependencies": {
+    "@etherm/tui-react": "workspace:*",
+    "@opentui/core": "^0.9.18",
+    "@opentui/react": "^0.9.18",
+    "react": "^19.3.0"
+  },
+  "devDependencies": { "tsx": "^4.20.6" }
+}

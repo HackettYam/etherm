@@ -1,0 +1,33 @@
+{
+  "name": "@etherm/tui-react",
+  "version": "0.2.0",
+  "description": "Terminal UI primitives and lifecycle helpers for React on OpenTUI.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=26.4.0"
+  },
+  "peerDependencies": {
+    "@opentui/core": "^0.9.18",
+    "@opentui/react": "^0.9.18",
+    "react": "^19.2.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
+  },
+  "dependencies": {
+    "@etherm/core": "workspace:*"
+  }
+}

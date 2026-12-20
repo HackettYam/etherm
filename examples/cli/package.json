@@ -1,0 +1,11 @@
+{
+  "name": "@etherm/example-cli",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "tsx index.ts" },
+  "dependencies": {
+    "@etherm/cli": "workspace:*",
+    "@etherm/prompts": "workspace:*"
+  },
+  "devDependencies": { "tsx": "^4.20.6" }
+}
